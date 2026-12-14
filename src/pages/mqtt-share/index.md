@@ -5,6 +5,8 @@ project: 로컬 와이파이 공유
 subtitle: MQTT-WebSocket · 같은 와이파이끼리 브라우저만으로 주고받고, 끝나면 모두 지웁니다
 description: 같은 와이파이에서 브라우저만으로 파일과 메시지를 임시로 주고받는 로컬 MQTT 공유 사이트
 status: done
+support: active
+ai: true
 stack: [Node.js, MQTT, WebSocket, aedes]
 tabs:
   - { label: 소개, href: /mqtt-share/ }

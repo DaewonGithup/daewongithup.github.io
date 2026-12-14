@@ -82,6 +82,8 @@ h1, h2, h3 { line-height: 1.3; font-weight: 700; }
 .badge.wip { color: var(--amber); border-color: var(--amber); }
 .badge.planned { color: var(--muted); }
 .badge.ai { color: var(--sky); border-color: var(--sky); }
+.badge.support-active { color: #c4b5fd; border-color: #a78bfa; }
+.badge.support-ended { color: var(--muted); border-style: dashed; }
 .tag { color: var(--muted); }
 
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }

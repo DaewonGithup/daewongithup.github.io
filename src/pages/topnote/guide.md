@@ -5,6 +5,8 @@ project: TopNote
 subtitle: 내려받기부터 단축키까지
 description: TopNote 설치, 사용법, 단축키, 자주 묻는 질문
 status: done
+support: active
+ai: true
 stack: [Windows 10/11]
 tabs:
   - { label: 소개, href: /topnote/ }

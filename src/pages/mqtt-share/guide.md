@@ -5,6 +5,8 @@ project: 로컬 와이파이 공유
 subtitle: 호스트 한 명이 켜고, 나머지는 브라우저로 들어옵니다
 description: 로컬 와이파이 파일·메시지 공유 설치와 사용법, 자주 묻는 질문
 status: done
+support: active
+ai: true
 stack: [Windows, macOS, Linux]
 tabs:
   - { label: 소개, href: /mqtt-share/ }

@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, software, hardware, statusLabel } from '../data/site.js';
+import { site, software, hardware, statusLabel, supportLabel } from '../data/site.js';
 ---
 <Base>
   <section class="hero">
@@ -23,6 +23,7 @@ import { site, software, hardware, statusLabel } from '../data/site.js';
           <div class="card-body">
             <div class="tags">
               <span class={`badge ${p.status}`}>{statusLabel[p.status]}</span>
+              {p.status === 'done' && p.support && <span class={`badge support-${p.support}`}>{supportLabel[p.support]}</span>}
               {p.ai && <span class="badge ai">AI 협업</span>}
             </div>
             <h3><a href={`/${p.slug}/`}>{p.title}</a></h3>

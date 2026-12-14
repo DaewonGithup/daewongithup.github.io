@@ -1,7 +1,7 @@
 ---
 // Layout for project markdown pages; frontmatter drives the header block.
 import Base from './Base.astro';
-import { statusLabel } from '../data/site.js';
+import { statusLabel, supportLabel } from '../data/site.js';
 
 const { frontmatter: fm } = Astro.props;
 const tabs = fm.tabs ?? [];
@@ -13,6 +13,7 @@ const tabs = fm.tabs ?? [];
     {fm.subtitle && <p class="subtitle">{fm.subtitle}</p>}
     <div class="tags">
       {fm.status && <span class={`badge ${fm.status}`}>{statusLabel[fm.status]}</span>}
+      {fm.status === 'done' && fm.support && <span class={`badge support-${fm.support}`}>{supportLabel[fm.support]}</span>}
       {fm.ai && <span class="badge ai">AI 협업으로 제작</span>}
       {(fm.stack ?? []).map((s) => <span class="tag">{s}</span>)}
     </div>

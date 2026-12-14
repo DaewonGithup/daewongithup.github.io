@@ -5,6 +5,8 @@ project: TopNote
 subtitle: 다른 창을 클릭해도 뒤로 사라지지 않는 Windows용 메모 앱
 description: 항상 맨 위에 떠 있는 Windows용 메모 앱 TopNote 소개
 status: done
+support: active
+ai: true
 stack: [Electron, JavaScript, node:test]
 tabs:
   - { label: 소개, href: /topnote/ }

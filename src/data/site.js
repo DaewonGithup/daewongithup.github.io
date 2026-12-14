@@ -6,7 +6,7 @@ export const site = {
   discussions: 'https://github.com/DaewonGithup/daewongithup.github.io/discussions',
 };
 
-// status: done | wip | planned
+// status: done | wip | planned. support: active | ended, shown only when status is done
 export const software = [
   {
     slug: 'topnote',
@@ -14,6 +14,8 @@ export const software = [
     subtitle: 'Windows 항상 위 메모',
     summary: '다른 창을 클릭해도 뒤로 사라지지 않고 맨 위에 떠 있는 Windows용 메모 앱.',
     status: 'done',
+    support: 'active',
+    ai: true,
     stack: ['Electron', 'JavaScript'],
     image: '/images/topnote/icon.png',
     fit: 'contain', // shortcut: app icon until a real screenshot exists, then drop this
@@ -25,6 +27,8 @@ export const software = [
     subtitle: 'MQTT-WebSocket',
     summary: '같은 와이파이에 있는 사람끼리 브라우저만으로 파일과 메시지를 주고받고, 끝나면 모두 지웁니다.',
     status: 'done',
+    support: 'active',
+    ai: true,
     stack: ['Node.js', 'MQTT', 'WebSocket'],
     image: '/images/mqtt-share/host.webp',
     links: { guide: '/mqtt-share/guide/' },
@@ -49,3 +53,4 @@ export const hardware = [
 ];
 
 export const statusLabel = { done: '완료', wip: '진행 중', planned: '계획 중' };
+export const supportLabel = { active: '업데이트 지원', ended: '업데이트 종료' };
