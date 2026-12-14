@@ -1,6 +1,6 @@
 export const site = {
   name: 'DaewonGithup',
-  intro: '라즈베리파이·ESP32로 물건을 만들고, 필요한 소프트웨어는 직접 짭니다.',
+  intro: '라즈베리파이·ESP32로 물건을 만들고, 필요한 소프트웨어는 AI 에이전트와 제가 함께 짭니다.',
   sub: '여기서 제가 만든 것들을 보고, 쓰는 법을 익혀 갈 수 있어요.',
   github: 'https://github.com/DaewonGithup',
   discussions: 'https://github.com/DaewonGithup/daewongithup.github.io/discussions',
