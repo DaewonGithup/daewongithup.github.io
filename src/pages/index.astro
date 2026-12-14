@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, software, hardware, statusLabel } from '../data/site.js';
+---
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <p class="prompt" aria-hidden="true">$ whoami</p>
+      <h1>{site.name}</h1>
+      <p class="lead">{site.intro}</p>
+      <p class="muted">{site.sub}</p>
+    </div>
+  </section>
+
+  <section id="software" class="wrap section">
+    <h2><span class="hash" aria-hidden="true">#</span> 소프트웨어</h2>
+    <ul class="cards">
+      {software.map((p) => (
+        <li class="card">
+          <a class="card-img" href={`/${p.slug}/`} tabindex="-1" aria-hidden="true">
+            <img class={p.fit} src={p.image} alt="" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="tags">
+              <span class={`badge ${p.status}`}>{statusLabel[p.status]}</span>
+              {p.ai && <span class="badge ai">AI 협업</span>}
+            </div>
+            <h3><a href={`/${p.slug}/`}>{p.title}</a></h3>
+            <p class="card-sub">{p.subtitle}</p>
+            <p>{p.summary}</p>
+            <p class="stack">{p.stack.join(' · ')}</p>
+            <div class="actions">
+              <a class="btn" href={`/${p.slug}/`}>소개</a>
+              {p.links.guide && <a class="btn primary" href={p.links.guide}>사용법</a>}
+              {p.links.updates && <a class="btn primary" href={p.links.updates}>업데이트</a>}
+            </div>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="hardware" class="wrap section">
+    <h2><span class="hash" aria-hidden="true">#</span> 하드웨어 <span class="muted small">제작 예정</span></h2>
+    <p class="muted">라즈베리파이와 ESP32로 만들 예정인 것들이에요. 완성되면 사진과 회로, 만드는 법을 올립니다.</p>
+    <ul class="plans">
+      {hardware.map((h) => (
+        <li>
+          <span class={`badge ${h.status}`}>{statusLabel[h.status]}</span>
+          <strong>{h.title}</strong>
+          <span class="muted">{h.summary}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
